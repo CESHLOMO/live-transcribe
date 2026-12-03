@@ -44,4 +44,4 @@ The app is a general-purpose tool and is not directed at children; it collects n
 ## Changes and contact
 
 If this policy changes, the new version is published at the same address and the date above changes.
-Questions: open an issue at https://github.com/shlomyeisenberg-lang/live-transcribe/issues
+Questions: open an issue at https://github.com/CESHLOMO/live-transcribe/issues

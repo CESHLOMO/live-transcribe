@@ -38,4 +38,4 @@
 ## שינויים ויצירת קשר
 
 אם המדיניות תשתנה, הגרסה החדשה תפורסם באותה כתובת והתאריך למעלה יתעדכן.
-שאלות: https://github.com/shlomyeisenberg-lang/live-transcribe/issues
+שאלות: https://github.com/CESHLOMO/live-transcribe/issues

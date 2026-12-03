@@ -11,7 +11,7 @@ There are two apps, built from the same code:
 
 ## Download
 
-**[⬇ Download the latest version](https://github.com/shlomyeisenberg-lang/live-transcribe/releases/latest)**
+**[⬇ Download the latest version](https://github.com/CESHLOMO/live-transcribe/releases/latest)**
 
 | KolScribe | KolScribe English | What it is |
 |---|---|---|
@@ -51,12 +51,12 @@ Your voice and transcripts stay on your computer; the apps have no telemetry, an
 
 ## Feedback, bugs and feature requests
 
-* **[Open an issue](https://github.com/shlomyeisenberg-lang/live-transcribe/issues/new)** for bugs and feature requests.
+* **[Open an issue](https://github.com/CESHLOMO/live-transcribe/issues/new)** for bugs and feature requests.
 * Anything private, complaints or questions: **[ceshlomo@gmail.com](mailto:ceshlomo@gmail.com)**
 
 ## Need software or AI for your business?
 
-If you like this app, I build custom software and set up AI and automation for businesses. **[ceshlomo@gmail.com](mailto:ceshlomo@gmail.com)** · [github.com/shlomyeisenberg-lang](https://github.com/shlomyeisenberg-lang)
+If you like this app, I build custom software and set up AI and automation for businesses. **[ceshlomo@gmail.com](mailto:ceshlomo@gmail.com)** · [github.com/CESHLOMO](https://github.com/CESHLOMO)
 
 ## License
 
