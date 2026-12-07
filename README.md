@@ -45,6 +45,17 @@ Mac: the first time, macOS says it cannot check the app (it is free and not regi
 * Models include GigaAM with the Otzaria library word model, Qwen3-ASR Hebrew, Whistle, Parakeet and Moonshine.
 * English and Hebrew interface, light and dark themes.
 
+## כתבן — תוסף לאוצריא
+
+**כתבן** (`plugins/ceshlomo.katvan-1.0.0.otzplugin`) הוא תוסף אחד לאוצריא עם לשוניות:
+
+* **תמלול:** הכתבה חיה ותמלול קובץ שמע, עם האפליקציה קול סופר שבמחשב.
+* **מסמכים:** צפייה בקובצי PDF ובתמונות, חיפוש בתוך המסמך, סימניות, תוכן עניינים, ותיקיות משלכם שמופיעות גם בחיפוש הספרייה של אוצריא.
+* **זיהוי טקסט:** חילוץ הטקסט שכבר יש ב-PDF, וזיהוי טקסט עברי (OCR) בסריקות ובתמונות, במחשב ובלי אינטרנט.
+* **ייצוא:** קובץ Word, קובץ טקסט ו-PDF עם טקסט לחיפוש.
+
+התקנה: באוצריא, **הגדרות ← תוספים ← התקנה מקובץ**, ובוחרים את הקובץ. כל הלשוניות חוץ מהתמלול עובדות גם בלי קול סופר וגם בלי אינטרנט. משוב והצעות: [Issues](https://github.com/CESHLOMO/live-transcribe/issues).
+
 ## Privacy
 
 Your voice and transcripts stay on your computer; the apps have no telemetry, analytics or account. See the full [privacy policy](PRIVACY.md) ([עברית](PRIVACY.he.md)).
