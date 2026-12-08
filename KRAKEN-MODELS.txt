@@ -1,0 +1,37 @@
+Kraken models converted for KolScribe (I01, hosted in I13)
+
+These ONNX files are conversions of Kraken recognition models, made with
+tools/ocr/kraken-to-onnx.py. The weights are unchanged; only the file format
+is different, so the original licences apply. They were converted by the
+workflow .github/workflows/convert-kraken.yml of KolScribe's source repo,
+which checks each ONNX file against the original PyTorch model.
+
+kraken-ppocr-v6-medium.onnx
+  PP-OCRv6 (medium) multilingual handwritten and printed text recognition
+  model for Kraken, by Benjamin Kiessling (ALMAnaCH, Inria Paris).
+  44 languages in 10 scripts (Hebrew, Syriac, Latin, Arabic, Greek, Cyrillic,
+  Armenian, Georgian, Ethiopic, Malayalam).
+  Source: https://zenodo.org/records/21788410 (medium.safetensors)
+  Licence: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+  The architecture is adapted from PaddlePaddle's PP-OCRv6 (Apache-2.0).
+
+kraken-ppocr-v6-small.onnx
+  PP-OCRv6 (small) multilingual handwritten and printed text recognition
+  model for Kraken, by Benjamin Kiessling (ALMAnaCH, Inria Paris). The same
+  44 languages as the medium model; smaller and about four times faster.
+  Source: https://zenodo.org/records/21788405 (small.safetensors)
+  Licence: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+  The architecture is adapted from PaddlePaddle's PP-OCRv6 (Apache-2.0).
+
+kraken-qoruyo-serto.onnx
+  Qoruyo: Syriac model for the recognition of printed text in Serto,
+  by Beth Mardutho: The Syriac Institute.
+  Source: https://zenodo.org/records/17406677 (serto_print_best_02.mlmodel)
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: converted from Kraken's CoreML format to ONNX; weights unchanged.
+
+Kraken itself (https://kraken.re, github.com/mittagessen/kraken) is by
+Benjamin Kiessling and is licensed under the Apache License 2.0. KolScribe
+does not include Kraken's code: it runs the converted networks with its own
+glue code (web/ocr/krakcore.js) on ONNX Runtime.
