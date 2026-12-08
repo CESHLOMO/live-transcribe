@@ -1,4 +1,4 @@
-Kraken models converted for KolScribe (I01, hosted in I13)
+Kraken models converted for KolScribe (I01, hosted in I13, more in I21)
 
 These ONNX files are conversions of Kraken recognition models, made with
 tools/ocr/kraken-to-onnx.py. The weights are unchanged; only the file format
@@ -27,6 +27,25 @@ kraken-qoruyo-serto.onnx
   Qoruyo: Syriac model for the recognition of printed text in Serto,
   by Beth Mardutho: The Syriac Institute.
   Source: https://zenodo.org/records/17406677 (serto_print_best_02.mlmodel)
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: converted from Kraken's CoreML format to ONNX; weights unchanged.
+
+kraken-biblia.onnx
+  Medieval Hebrew manuscripts (BiblIA), version 1.0: Kraken recognition
+  model for Hebrew manuscripts in Ashkenazi, Italian and Sephardi bookhands,
+  by Daniel Stökl Ben Ezra (EPHE, PSL).
+  Source: https://zenodo.org/records/5468286 (BiblIA_01.mlmodel)
+  Licence: Creative Commons Attribution-ShareAlike 4.0 International
+  (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: converted from Kraken's CoreML format to ONNX; weights unchanged.
+  The converted file is shared under the same licence (CC BY-SA 4.0).
+
+kraken-sophro-mhiro.onnx
+  Sophro Mhiro: Syriac model for the recognition of manuscript text in
+  Serto, Estrangela and East Syriac scripts, by Beth Mardutho: The Syriac
+  Institute (George Kiraz, Christine Roughan, Daniel Stökl Ben Ezra).
+  Source: https://zenodo.org/records/17406773 (syr_41transcribathon_docs_d_3.mlmodel)
   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
   https://creativecommons.org/licenses/by/4.0/
   Changes: converted from Kraken's CoreML format to ONNX; weights unchanged.
