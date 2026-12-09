@@ -190,8 +190,10 @@ var r=document.documentElement;r.lang=l;r.dir=l==="he"?"rtl":"ltr";})();
   <div class="grid">
     <div class="card help">
       <h3>Windows</h3>
-      <p><span lang="he">Windows עלול להזהיר שהתוכנה לא חתומה. לוחצים <b>מידע נוסף</b> (More info) ואז <b>הפעל בכל זאת</b> (Run anyway).</span>
-         <span lang="en">Windows may warn that the app is unsigned: click <b>More info</b>, then <b>Run anyway</b>.</span></p>
+      <p><span lang="he">Windows עלול להזהיר שהתוכנה לא חתומה (חלון כחול: „Windows הגן על המחשב שלך”). לוחצים <b>מידע נוסף</b> (More info) ואז <b>הפעל בכל זאת</b> (Run anyway).</span>
+         <span lang="en">Windows may warn that the app is unsigned (a blue window: “Windows protected your PC”). Click <b>More info</b>, then <b>Run anyway</b>.</span></p>
+      <p class="note"><span lang="he">אין כפתור „הפעל בכל זאת” ו-Windows אומר שהאפליקציה נחסמה? זה <b>Smart App Control</b>, משהו אחר. <a href="#smart-app-control">מה עושים</a>.</span>
+         <span lang="en">No “Run anyway” button, and Windows says the app was blocked? That is <b>Smart App Control</b>, a different thing. <a href="#smart-app-control">What to do</a>.</span></p>
     </div>
     <div class="card help">
       <h3>Mac</h3>
@@ -199,6 +201,27 @@ var r=document.documentElement;r.lang=l;r.dir=l==="he"?"rtl":"ltr";})();
          <span lang="en">The first time, macOS says it cannot check the app (it is free and not registered with Apple). On macOS 15 or later press <b>Done</b>, then open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>. On macOS 12 to 14, right-click the app and choose <b>Open</b>.</span></p>
     </div>
   </div>
+
+  <section class="card help guide" id="smart-app-control" aria-labelledby="sac-title" style="margin-top:16px">
+    <h3 id="sac-title"><span lang="he">אם Windows חוסם את האפליקציה (Smart App Control)</span><span lang="en">If Windows blocks the app (Smart App Control)</span></h3>
+    <p><span lang="he"><b>Smart App Control</b> היא הגנה של Windows 11 שמריצה רק תוכנות חתומות דיגיטלית או תוכנות ש-Microsoft כבר מכירה. קול סופר עוד לא חתומה, ולכן כשההגנה פועלת, Windows חוסם את ההתקנה ואין כפתור „הפעל בכל זאת”.</span>
+       <span lang="en"><b>Smart App Control</b> is a Windows 11 protection that only runs programs that are digitally signed or that Microsoft already knows. KolScribe is not signed yet, so when it is on, Windows blocks the installer and there is no “Run anyway” button.</span></p>
+    <ol class="steps">
+      <li><span lang="he"><b>בדקו מאיפה הקובץ.</b> הורידו אותו רק מהעמוד הזה או מעמוד הגרסאות של KolScribe ב-GitHub. אם הקובץ הגיע ממקום אחר, אל תפעילו אותו.</span>
+          <span lang="en"><b>Check where the file came from.</b> Only use a file downloaded from this page or from KolScribe's releases page on GitHub. If it came from anywhere else, do not run it.</span></li>
+      <li><span lang="he"><b>ראו אם ההגנה פועלת.</b> פותחים <b>אבטחת Windows ← בקרת אפליקציות ודפדפן ← הגדרות Smart App Control</b> (Windows Security → App &amp; browser control → Smart App Control settings). שם כתוב אם היא <b>פועלת</b>, <b>במצב הערכה</b> או <b>כבויה</b>.</span>
+          <span lang="en"><b>See whether it is on.</b> Open <b>Windows Security → App &amp; browser control → Smart App Control settings</b>. It shows whether it is <b>On</b>, in <b>Evaluation</b> mode, or <b>Off</b>.</span></li>
+      <li><span lang="he"><b>ב-Windows 11 מעודכן</b> (עדכון מרץ 2026 ומעלה): Microsoft מאפשרת לכבות ולהדליק את Smart App Control בלי להתקין את Windows מחדש. כדאי קודם להריץ <b>Windows Update</b>. אחר כך: בוחרים <b>כבוי</b> באותו מסך, מתקינים את קול סופר, ואם רוצים מדליקים שוב.</span>
+          <span lang="en"><b>On an up-to-date Windows 11</b> (the March 2026 update or later): Microsoft lets you turn Smart App Control off and on again without reinstalling Windows. Run <b>Windows Update</b> first. Then choose <b>Off</b> on that same screen, install KolScribe, and turn it back on if you want.</span></li>
+      <li><span lang="he"><b>חשוב לדעת:</b> כשמדליקים את Smart App Control שוב, היא עלולה לחסום גם את פתיחת קול סופר וגם את העדכונים שלה, כי האפליקציה עוד לא חתומה. אם זה קורה, אפשר לכבות אותה שוב, או להשאיר אותה פועלת ולחכות לגרסה חתומה.</span>
+          <span lang="en"><b>Good to know:</b> when you turn Smart App Control back on, it may block KolScribe from opening and from updating, because the app is not signed yet. If that happens, you can turn it off again, or leave it on and wait for a signed version.</span></li>
+      <li><span lang="he"><b>ב-Windows 11 ישן יותר</b>, שבו המסך לא מאפשר להדליק אותה שוב: כיבוי הוא חד-כיווני, ואפשר להדליק אותה שוב רק אחרי איפוס או התקנה מחדש של Windows. זו החלטה שלכם: אפשר לעדכן קודם את Windows ולבדוק שוב, או להשאיר אותה פועלת ולא להתקין עכשיו.</span>
+          <span lang="en"><b>On an older Windows 11</b>, where that screen does not let you turn it back on: turning it off is one-way, and it can only be turned on again by resetting or reinstalling Windows. That is your choice: update Windows first and look again, or leave it on and skip installing for now.</span></li>
+      <li><span lang="he"><b>מחשב של עבודה או ארגון:</b> שם החסימה באה בדרך כלל ממדיניות של הארגון (App Control for Business). פנו למחלקת המחשבים.</span>
+          <span lang="en"><b>A work or school computer:</b> the block there usually comes from the organization's policy (App Control for Business). Ask your IT department.</span></li>
+    </ol>
+    <p class="note"><span lang="he">כבו רק את Smart App Control, ורק אם החלטתם. אל תכבו את Microsoft Defender או הגנות אחרות. מידע מ-Microsoft: </span><span lang="en">Only turn off Smart App Control, and only if you decide to. Do not turn off Microsoft Defender or other protections. Microsoft's own page: </span><a class="ltr" href="https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003">Smart App Control FAQ</a></p>
+  </section>
 
   <h2><span lang="he">תוספים לאוצריא</span><span lang="en">Plugins for Otzaria</span></h2>
   <div class="grid">
