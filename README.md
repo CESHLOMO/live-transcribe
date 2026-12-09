@@ -11,6 +11,8 @@ There are two apps, built from the same code:
 
 ## Download
 
+**[🖱 Easy download page](https://ceshlomo.github.io/live-transcribe/)** (which file to choose, in plain words, Hebrew and English)
+
 **[⬇ Download the latest version](https://github.com/CESHLOMO/live-transcribe/releases/latest)**
 
 | KolScribe | KolScribe English | What it is |

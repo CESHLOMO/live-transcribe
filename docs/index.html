@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KolScribe – הורדה | Download</title>
+<meta name="description" content="הורדת קול סופר (KolScribe) ו-KolScribe English: תמלול דיבור לטקסט בחינם, במחשב שלכם, ל-Windows ול-Mac. Free on-device speech-to-text for Windows and Mac.">
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#ffffff; --ink:#16191d; --muted:#5a6470; --line:#e2e6ea;
+    --accent:#1f5fd6; --accent-ink:#ffffff; --accent-soft:#e8effc; --ok:#177245; --ok-soft:#e5f4ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#111418; --card:#191e25; --ink:#e7eaee; --muted:#9ba5b2; --line:#2a313a;
+      --accent:#6b9bf2; --accent-ink:#0b1020; --accent-soft:#1d2a40; --ok:#5fcf94; --ok-soft:#173025;
+    }
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:24px 16px 56px; }
+  a { color:var(--accent); }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:28px; }
+  .brand { font-weight:700; font-size:1.05rem; }
+  .lang { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
+          padding:6px 14px; font:inherit; font-size:.92rem; cursor:pointer; }
+  .lang:focus-visible, .btn:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  h1 { font-size:clamp(1.6rem,4.5vw,2.3rem); line-height:1.25; margin:0 0 10px; }
+  h2 { font-size:1.3rem; margin:44px 0 14px; }
+  h3 { font-size:1.12rem; margin:0 0 4px; }
+  p { margin:0 0 12px; }
+  .lead { color:var(--muted); font-size:1.08rem; max-width:44em; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:720px) { .grid { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card .who { color:var(--muted); margin:0 0 16px; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;
+         background:var(--accent); color:var(--accent-ink); text-decoration:none; font-weight:700;
+         font-size:1.08rem; padding:14px 18px; border-radius:11px; margin:0 0 10px; }
+  .btn small { font-weight:500; opacity:.85; font-size:.85rem; }
+  .btn.alt { background:transparent; color:var(--accent); border:1.5px solid var(--accent); font-size:1rem; padding:11px 16px; }
+  .btn svg { width:20px; height:20px; flex:none; fill:currentColor; }
+  .note { font-size:.9rem; color:var(--muted); margin:6px 0 0; }
+  .badge { display:inline-block; background:var(--ok-soft); color:var(--ok); font-size:.78rem; font-weight:700;
+           border-radius:999px; padding:2px 10px; margin-inline-start:6px; vertical-align:middle; }
+  .files { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line);
+           border-radius:14px; overflow:hidden; }
+  .files th, .files td { padding:12px 14px; border-bottom:1px solid var(--line); text-align:start; vertical-align:top; }
+  .files tr:last-child td { border-bottom:0; }
+  .files th { background:var(--accent-soft); font-size:.92rem; }
+  .files td a { white-space:nowrap; }
+  .files .what { color:var(--muted); font-size:.95rem; font-weight:400; }
+  .files td[data-ed]::before { display:none; }
+  @media (max-width:640px) {
+    .files thead { display:none; }
+    .files, .files tbody, .files tr, .files td { display:block; width:100%; }
+    .files tr { border-bottom:1px solid var(--line); padding:6px 0; }
+    .files tr:last-child { border-bottom:0; }
+    .files td { border:0; padding:4px 14px; }
+    .files td.kind { font-weight:700; padding-top:10px; }
+    .files td[data-ed]::before { display:inline-block; min-width:9.5em; color:var(--muted); font-size:.88rem; }
+    html[lang="he"] .files td[data-ed="main"]::before { content:"קול סופר:"; }
+    html[lang="en"] .files td[data-ed="main"]::before { content:"KolScribe:"; }
+    .files td[data-ed="english"]::before { content:"KolScribe English:"; }
+  }
+  ol.steps { margin:0; padding-inline-start:22px; }
+  ol.steps li { margin:0 0 8px; }
+  .help { border-inline-start:4px solid var(--accent); }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+  /* language switch: everything is written twice, the page shows one */
+  html[lang="he"] [lang="en"]:not(html), html[lang="en"] [lang="he"]:not(html) { display:none !important; }
+  .ltr { direction:ltr; unicode-bidi:isolate; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="brand"><span lang="he">קול סופר · KolScribe</span><span lang="en">KolScribe · קול סופר</span></div>
+    <button class="lang" id="lang" type="button"><span lang="he">English</span><span lang="en">עברית</span></button>
+  </div>
+
+  <h1><span lang="he">הורדת קול סופר</span><span lang="en">Download KolScribe</span></h1>
+  <p class="lead">
+    <span lang="he">תמלול דיבור לטקסט בחינם, ל-Windows ול-Mac. מדברים, והטקסט מופיע. הכול רץ במחשב שלכם: ההקלטות לא יוצאות ממנו.</span>
+    <span lang="en">Free speech-to-text for Windows and Mac. Speak and watch the text appear. Everything runs on your own computer: your audio never leaves it.</span>
+  </p>
+  <p class="note" id="detected" hidden>
+    <span lang="he">זיהינו שאתם על <b class="os-he"></b>, ולכן הכפתור הגדול מתאים למחשב שלכם.</span>
+    <span lang="en">You seem to be on <b class="os-en"></b>, so the big button is the one for your computer.</span>
+  </p>
+
+  <h2><span lang="he">1. בחרו גרסה</span><span lang="en">1. Choose your app</span></h2>
+  <div class="grid">
+    <section class="card" aria-labelledby="ed-main">
+      <h3 id="ed-main"><span lang="he">קול סופר</span><span lang="en">KolScribe (קול סופר)</span></h3>
+      <p class="who">
+        <span lang="he">לדוברי עברית, ללימוד תורה ולמשתמשי אוצריא. ממשק בעברית ובאנגלית.</span>
+        <span lang="en">For Hebrew speakers, Torah study and Otzaria users. Hebrew and English interface.</span>
+      </p>
+      <div class="pick" data-edition="main">
+        <a class="btn os-win" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-Setup.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>
+          <span><span lang="he">הורדה ל-Windows</span><span lang="en">Download for Windows</span></span>
+        </a>
+        <a class="btn os-mac" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-mac.dmg">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span><span lang="he">הורדה ל-Mac</span><span lang="en">Download for Mac</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="ed-en">
+      <h3 id="ed-en">KolScribe English</h3>
+      <p class="who">
+        <span lang="he">לדוברי אנגלית. ממשק באנגלית בלבד. אפשר להתקין אותה לצד קול סופר.</span>
+        <span lang="en">For English speakers. English interface. Installs and runs side by side with KolScribe.</span>
+      </p>
+      <div class="pick" data-edition="english">
+        <a class="btn os-win" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-Setup.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>
+          <span><span lang="he">הורדה ל-Windows</span><span lang="en">Download for Windows</span></span>
+        </a>
+        <a class="btn os-mac" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-mac.dmg">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span><span lang="he">הורדה ל-Mac</span><span lang="en">Download for Mac</span></span>
+        </a>
+        <p class="note"><a href="english/"><span lang="he">עמוד KolScribe English</span><span lang="en">KolScribe English page</span></a></p>
+      </div>
+    </section>
+  </div>
+  <p class="note">
+    <span lang="he">הכפתורים מורידים תמיד את הגרסה החדשה ביותר. ב-Windows זו תוכנת ההתקנה (המומלצת), ב-Mac קובץ dmg: פותחים וגוררים את האפליקציה לתיקיית Applications.</span>
+    <span lang="en">The buttons always download the newest version. On Windows it is the installer (recommended); on a Mac a .dmg file: open it and drag the app to Applications.</span>
+  </p>
+
+  <h2><span lang="he">2. איזה קובץ אני צריך?</span><span lang="en">2. Which file do I need?</span></h2>
+  <p>
+    <span lang="he">לא בטוחים? קחו את <b>תוכנת ההתקנה</b>. שאר הקבצים הם לצרכים מיוחדים:</span>
+    <span lang="en">Not sure? Take the <b>installer</b>. The other files are for special cases:</span>
+  </p>
+  <table class="files">
+    <thead>
+      <tr>
+        <th><span lang="he">מה זה</span><span lang="en">What it is</span></th>
+        <th><span lang="he">קול סופר</span><span lang="en">KolScribe</span></th>
+        <th>KolScribe English</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="kind"><span lang="he">Windows: תוכנת התקנה</span><span lang="en">Windows installer</span><span class="badge"><span lang="he">מומלץ</span><span lang="en">Recommended</span></span>
+          <div class="what"><span lang="he">מתקינה למשתמש שלכם, בלי הרשאות מנהל, ומתעדכנת לבד.</span><span lang="en">Installs for your user, no administrator needed, and updates itself.</span></div></td>
+        <td data-ed="main"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-Setup.exe">KolScribe-Setup.exe</a></td>
+        <td data-ed="english"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-Setup.exe">KolScribeEnglish-Setup.exe</a></td>
+      </tr>
+      <tr>
+        <td class="kind"><span lang="he">Windows: נייד (בלי התקנה)</span><span lang="en">Windows portable (no install)</span>
+          <div class="what"><span lang="he">קובץ אחד שמפעילים ישר, למשל מדיסק-און-קי. מודלים נוספים יורדים בפעם הראשונה שמשתמשים בהם.</span><span lang="en">One file you just run, for example from a USB stick. Extra models download the first time you use them.</span></div></td>
+        <td data-ed="main"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe.exe">KolScribe.exe</a></td>
+        <td data-ed="english"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish.exe">KolScribeEnglish.exe</a></td>
+      </tr>
+      <tr>
+        <td class="kind"><span lang="he">Windows: לא מקוון</span><span lang="en">Windows offline</span>
+          <div class="what"><span lang="he">למחשבים בלי אינטרנט: המודלים כבר בפנים. קובץ גדול (בערך גיגה).</span><span lang="en">For computers without internet: the models are already inside. A big file (about 1 GB).</span></div></td>
+        <td data-ed="main"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-Offline.exe">KolScribe-Offline.exe</a></td>
+        <td data-ed="english"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-Offline.exe">KolScribeEnglish-Offline.exe</a></td>
+      </tr>
+      <tr>
+        <td class="kind"><span lang="he">Mac</span><span lang="en">Mac</span><span class="badge"><span lang="he">מומלץ</span><span lang="en">Recommended</span></span>
+          <div class="what"><span lang="he">macOS 12 ומעלה, למעבדי Apple ו-Intel. פותחים וגוררים ל-Applications.</span><span lang="en">macOS 12 or later, Apple silicon and Intel. Open it and drag the app to Applications.</span></div></td>
+        <td data-ed="main"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-mac.dmg">KolScribe-mac.dmg</a></td>
+        <td data-ed="english"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-mac.dmg">KolScribeEnglish-mac.dmg</a></td>
+      </tr>
+      <tr>
+        <td class="kind"><span lang="he">Mac: לא מקוון</span><span lang="en">Mac offline</span>
+          <div class="what"><span lang="he">אפליקציית ה-Mac עם המודלים בפנים, למחשבים בלי אינטרנט. קובץ גדול.</span><span lang="en">The Mac app with the models inside, for computers without internet. A big file.</span></div></td>
+        <td data-ed="main"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-Offline-mac.dmg">KolScribe-Offline-mac.dmg</a></td>
+        <td data-ed="english"><a class="ltr" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-Offline-mac.dmg">KolScribeEnglish-Offline-mac.dmg</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2><span lang="he">3. אם מופיעה אזהרה</span><span lang="en">3. If you see a warning</span></h2>
+  <div class="grid">
+    <div class="card help">
+      <h3>Windows</h3>
+      <p><span lang="he">Windows עלול להזהיר שהתוכנה לא חתומה. לוחצים <b>מידע נוסף</b> (More info) ואז <b>הפעל בכל זאת</b> (Run anyway).</span>
+         <span lang="en">Windows may warn that the app is unsigned: click <b>More info</b>, then <b>Run anyway</b>.</span></p>
+    </div>
+    <div class="card help">
+      <h3>Mac</h3>
+      <p><span lang="he">בפעם הראשונה macOS אומר שאינו יכול לבדוק את האפליקציה (היא חינמית ולא רשומה אצל Apple). ב-macOS 15 ומעלה: לוחצים <b>Done</b>, ואז <b>הגדרות המערכת ← פרטיות ואבטחה</b> ולוחצים <b>Open Anyway</b>. ב-macOS 12 עד 14: לחיצה ימנית על האפליקציה ובוחרים <b>Open</b>.</span>
+         <span lang="en">The first time, macOS says it cannot check the app (it is free and not registered with Apple). On macOS 15 or later press <b>Done</b>, then open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>. On macOS 12 to 14, right-click the app and choose <b>Open</b>.</span></p>
+    </div>
+  </div>
+
+  <h2><span lang="he">תוספים לאוצריא</span><span lang="en">Plugins for Otzaria</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>כתבן</h3>
+      <p class="who"><span lang="he">תמלול, צפייה ב-PDF ובתמונות, זיהוי טקסט עברי (OCR) בסריקות, וייצוא ל-Word ול-PDF. עובד גם בלי אינטרנט.</span>
+        <span lang="en">Dictation, a PDF and picture viewer, Hebrew text recognition (OCR) for scans, and export to Word and PDF. Works without internet too.</span></p>
+      <a class="btn alt" href="https://github.com/CESHLOMO/live-transcribe/tree/main/plugins"><span lang="he">להורדת כתבן (קובץ <span class="ltr">.otzplugin</span>)</span><span lang="en">Get כתבן (.otzplugin file)</span></a>
+    </div>
+    <div class="card">
+      <h3><span lang="he">תוסף קול סופר</span><span lang="en">KolScribe plugin</span></h3>
+      <p class="who"><span lang="he">הכתבה חיה בתוך אוצריא, עם האפליקציה קול סופר שבמחשב. אם קול סופר עוד לא מותקן, התוסף מראה איך להוריד אותו.</span>
+        <span lang="en">Live dictation inside Otzaria, using the KolScribe app on your computer. If KolScribe is not installed yet, the plugin shows how to get it.</span></p>
+      <a class="btn alt" href="https://github.com/CESHLOMO/live-transcribe/releases/latest"><span lang="he">לקבצי <span class="ltr">.otzplugin</span> בגרסה האחרונה</span><span lang="en">.otzplugin files in the latest release</span></a>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3><span lang="he">התקנה באוצריא, בשלושה צעדים</span><span lang="en">Install in Otzaria in three steps</span></h3>
+    <ol class="steps">
+      <li><span lang="he">מורידים את קובץ התוסף (מסתיים ב-<span class="ltr">.otzplugin</span>).</span><span lang="en">Download the plugin file (it ends in <span class="ltr">.otzplugin</span>).</span></li>
+      <li><span lang="he">באוצריא פותחים <b>הגדרות ← תוספים ← התקנה מקובץ</b>.</span><span lang="en">In Otzaria open <b>Settings → Plugins → Install from file</b>.</span></li>
+      <li><span lang="he">בוחרים את הקובץ שהורדתם. זהו!</span><span lang="en">Choose the file you downloaded. That's it!</span></li>
+    </ol>
+  </div>
+
+  <h2><span lang="he">עוד</span><span lang="en">More</span></h2>
+  <p>
+    <a href="https://github.com/CESHLOMO/live-transcribe/releases/latest"><span lang="he">כל הקבצים של הגרסה האחרונה</span><span lang="en">All files of the latest version</span></a> ·
+    <a href="https://github.com/CESHLOMO/live-transcribe/releases"><span lang="he">כל הגרסאות</span><span lang="en">All versions</span></a> ·
+    <a href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/SHA256SUMS.txt"><span lang="he">בדיקת תקינות ההורדה (SHA256SUMS.txt)</span><span lang="en">Check your download (SHA256SUMS.txt)</span></a> ·
+    <a href="https://github.com/CESHLOMO/live-transcribe#readme"><span lang="he">מה האפליקציה עושה</span><span lang="en">What the app does</span></a>
+  </p>
+
+  <footer>
+    <p><span lang="he">חינם להורדה ולשימוש. שאלות, תקלות ורעיונות: </span><span lang="en">Free to download and use. Questions, bugs and ideas: </span>
+      <a href="https://github.com/CESHLOMO/live-transcribe/issues">GitHub Issues</a> · <a href="mailto:ceshlomo@gmail.com">ceshlomo@gmail.com</a></p>
+    <p><span lang="he">פרטיות: הקול והטקסט שלכם נשארים במחשב שלכם.</span><span lang="en">Privacy: your voice and text stay on your computer.</span>
+      <a href="https://github.com/CESHLOMO/live-transcribe/blob/main/PRIVACY.he.md" lang="he">מדיניות הפרטיות</a><a href="https://github.com/CESHLOMO/live-transcribe/blob/main/PRIVACY.md" lang="en">Privacy policy</a></p>
+  </footer>
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  function setLang(l) {
+    root.lang = l; root.dir = l === "he" ? "rtl" : "ltr";
+    document.title = l === "he" ? "קול סופר – הורדה" : "KolScribe – Download";
+    try { localStorage.setItem("kolscribe-dl-lang", l); } catch (e) {}
+  }
+  var want = null;
+  var m = /[?&]lang=(he|en)\b/.exec(location.search);
+  if (m) want = m[1];
+  if (!want) { try { want = localStorage.getItem("kolscribe-dl-lang"); } catch (e) {} }
+  if (want !== "he" && want !== "en") want = "he";
+  setLang(want);
+  document.getElementById("lang").addEventListener("click", function () {
+    setLang(root.lang === "he" ? "en" : "he");
+  });
+
+  // Put the visitor's computer first: Mac -> the Mac button is the big one.
+  var p = "";
+  try { p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || ""; } catch (e) {}
+  var ua = navigator.userAgent || "";
+  var os = /mac/i.test(p) || /Macintosh|Mac OS X/.test(ua) ? "mac"
+         : /win/i.test(p) || /Windows/.test(ua) ? "win" : "";
+  if (/iPhone|iPad|iPod|Android/.test(ua)) os = "";
+  var primary = os === "mac" ? "os-mac" : "os-win";
+  var other = primary === "os-mac" ? "os-win" : "os-mac";
+  Array.prototype.forEach.call(document.querySelectorAll(".pick"), function (box) {
+    var a = box.querySelector("." + primary), b = box.querySelector("." + other);
+    a.classList.remove("alt"); b.classList.add("alt");
+    box.insertBefore(a, box.firstChild);
+  });
+  if (os) {
+    var d = document.getElementById("detected");
+    d.querySelector(".os-he").textContent = os === "mac" ? "Mac" : "Windows";
+    d.querySelector(".os-en").textContent = os === "mac" ? "a Mac" : "Windows";
+    d.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
