@@ -2,12 +2,12 @@
 
 *Formerly "Live Transcribe" and before that "Hebrew Live Transcribe".*
 
-Free, on-device speech-to-text for Windows and Mac. Speak Hebrew, English and 25+ other languages and watch the text appear live. Everything runs on your own computer: your audio never leaves it.
+Free speech-to-text and text recognition (OCR) for Windows and Mac. Speak Hebrew, English and 25+ other languages and watch the text appear live, or open a scanned page, a PDF or a picture and get text you can edit, search and export. Everything runs on your own computer: your audio and pages never leave it.
 
-There are two apps, built from the same code:
+There are two standalone apps, built from the same code:
 
-* **KolScribe (קול סופר)**: for Hebrew speakers, Torah study and Otzaria users. English and Hebrew interface.
-* **KolScribe English**: for English-speaking users. English only (Hebrew can be switched on in Settings), without the Torah-study and Otzaria features. Installs and runs side by side with KolScribe.
+* **KolScribe (קול סופר)**: speech-to-text and OCR for Hebrew and English, including Hebrew handwriting. English and Hebrew interface.
+* **KolScribe English**: speech-to-text and OCR for English and other languages. English interface (Hebrew can be switched on in Settings). Installs and runs side by side with KolScribe.
 
 ## Download
 
@@ -23,7 +23,7 @@ There are two apps, built from the same code:
 | `KolScribe-mac.dmg` | `KolScribeEnglish-mac.dmg` | **Mac** (macOS 12+, Apple silicon and Intel). Open it and drag the app to Applications. |
 | `KolScribe-Offline-mac.dmg` | `KolScribeEnglish-Offline-mac.dmg` | The Mac app with the models inside. |
 
-Also in each release: `*.otzplugin` (plugins for [Otzaria](https://github.com/Otzaria): live transcription, and a custom Word editor with dictation; install in Otzaria via **Settings → Plugins → Install from file**. If KolScribe is not installed yet, the plugin shows the download links and how to install it), `SHA256SUMS.txt` to verify your download, and the files the apps use to update themselves (`latest-*.json`, `catalog.json`, the Mac `.zip` files).
+Also in each release: `*.otzplugin` (optional plugins, see below), `SHA256SUMS.txt` to verify your download, and the files the apps use to update themselves (`latest-*.json`, `catalog.json`, the Mac `.zip` files).
 
 Windows may warn that the app is unsigned: click **More info → Run anyway**.
 
@@ -36,18 +36,23 @@ Mac: the first time, macOS says it cannot check the app (it is free and not regi
 * **Voice commands:** say "period", "new line", "scratch that", "delete last word", "stop dictation" and more, in English and Hebrew. Edit, add or import your own commands in Settings.
 * **Hands-free start** (off by default): the app listens for "start dictation" (or "התחל הכתבה") and starts transcribing. Listening audio is never saved or sent.
 * **Get more models:** add speech-to-text models from Hugging Face (catalog, search or paste a link), with a check of whether each model runs on your computer.
-* **Rabbinic Hebrew boost** (KolScribe): better recognition of Torah and Talmud vocabulary in any Hebrew model.
-* **Library:** every recording is saved with its audio; play, correct, re-transcribe and export (TXT, SRT, VTT, Word).
+* **Rabbinic Hebrew boost** (KolScribe): better recognition of classical and rabbinic Hebrew vocabulary in any Hebrew model.
+* **OCR (text recognition):** open a printed page, a PDF or a picture and get text you can edit, search and export (Word, text, searchable PDF), all on your own computer. Read a whole folder at a time. Hebrew handwriting is read in KolScribe only; KolScribe English reads English and other languages.
+* **Library:** every recording and every scanned document is saved; play, correct, re-transcribe and export (TXT, SRT, VTT, Word).
 * **Built-in AI on your computer** (new in 2.1): one click downloads a recommended model for Hebrew (DictaLM 3.0) or English (Qwen3); nothing you write leaves your computer. You can also use LM Studio, Ollama, ChatGPT, Claude, Gemini and others, and choose a model for each task.
 * **AI tools:** Quick clean and Full clean (also automatically after every dictation), polish, summary, bullet points and translation, on the whole text or on any part you select. Results sit in a side panel, each labeled with the model that made it.
 * **Ask AI** (new in 2.1): ask a question about one transcription or search all of them; the answer links to the exact second in the recording.
-* **Word lists:** your own words and names, a built-in list of Jewish, Yeshivish and Chassidish English words, and the Hebrew Talmud phrases. **Learn from my edits** (new in 2.1): correct a word once in the editor and the app writes it your way from then on.
+* **Word lists:** your own words and names, with built-in lists of specialist English and Hebrew phrases (KolScribe). **Learn from my edits** (new in 2.1): correct a word once in the editor and the app writes it your way from then on.
 * **Guided tour** (new in 2.1): a short walk through every feature the first time you open the app (and any time from the **?** button).
 * **Automatic updates** for the installer and portable versions (you can turn the check off). The Microsoft Store versions are updated by the Store.
-* Models include GigaAM with the Otzaria library word model, Qwen3-ASR Hebrew, Whistle, Parakeet and Moonshine.
+* Models include GigaAM, Qwen3-ASR Hebrew, Whistle, Parakeet and Moonshine.
 * English and Hebrew interface, light and dark themes.
 
-## כתבן — תוסף לאוצריא
+## Otzaria plugins (optional)
+
+If you use the [Otzaria](https://github.com/Otzaria) library app, each release also has plugins for it: live transcription, and a custom Word editor with dictation. Install in Otzaria via **Settings → Plugins → Install from file**. If KolScribe is not installed yet, the plugin shows the download links and how to install it.
+
+### כתבן — תוסף לאוצריא
 
 **כתבן** (`plugins/ceshlomo.katvan-1.1.0.otzplugin`) הוא תוסף אחד לאוצריא עם לשוניות:
 
