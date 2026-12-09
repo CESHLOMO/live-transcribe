@@ -11,7 +11,7 @@ There are two apps, built from the same code:
 
 ## Download
 
-**[🖱 Easy download page](https://ceshlomo.github.io/live-transcribe/)** (which file to choose, in plain words, Hebrew and English)
+**[🖱 Easy download page](https://ceshlomo.github.io/live-transcribe/)** (which file to choose, in plain words, English by default with a Hebrew switch)
 
 **[⬇ Download the latest version](https://github.com/CESHLOMO/live-transcribe/releases/latest)**
 

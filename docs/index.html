@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KolScribe – הורדה | Download</title>
-<meta name="description" content="הורדת קול סופר (KolScribe) ו-KolScribe English: תמלול דיבור לטקסט בחינם, במחשב שלכם, ל-Windows ול-Mac. Free on-device speech-to-text for Windows and Mac.">
+<title>KolScribe – Download</title>
+<meta name="description" content="Download KolScribe (קול סופר) and KolScribe English: free speech-to-text and text recognition (OCR) that runs on your own computer, for Windows and Mac. הורדת קול סופר: תמלול ו-OCR בחינם, במחשב שלכם.">
+<script>
+(function(){var l="en",m=/[?&]lang=(he|en)\b/.exec(location.search);if(m)l=m[1];else{try{var v=localStorage.getItem("kolscribe-dl-lang");if(v==="he"||v==="en")l=v}catch(e){}}
+var r=document.documentElement;r.lang=l;r.dir=l==="he"?"rtl":"ltr";})();
+</script>
 <style>
   :root {
     --bg:#f6f7f9; --card:#ffffff; --ink:#16191d; --muted:#5a6470; --line:#e2e6ea;
@@ -83,8 +87,8 @@
 
   <h1><span lang="he">הורדת קול סופר</span><span lang="en">Download KolScribe</span></h1>
   <p class="lead">
-    <span lang="he">תמלול דיבור לטקסט בחינם, ל-Windows ול-Mac. מדברים, והטקסט מופיע. הכול רץ במחשב שלכם: ההקלטות לא יוצאות ממנו.</span>
-    <span lang="en">Free speech-to-text for Windows and Mac. Speak and watch the text appear. Everything runs on your own computer: your audio never leaves it.</span>
+    <span lang="he">תמלול דיבור לטקסט וזיהוי טקסט מתמונות (OCR), בחינם, ל-Windows ול-Mac. מדברים, והטקסט מופיע; מצלמים או סורקים דף, והטקסט מופיע. הכול רץ במחשב שלכם: ההקלטות והדפים לא יוצאים ממנו.</span>
+    <span lang="en">Free speech-to-text and text recognition (OCR) for Windows and Mac. Speak and watch the text appear; open a scanned page, PDF or picture and get text you can edit, search and export. Everything runs on your own computer: your audio and pages never leave it.</span>
   </p>
   <p class="note" id="detected" hidden>
     <span lang="he">זיהינו שאתם על <b class="os-he"></b>, ולכן הכפתור הגדול מתאים למחשב שלכם.</span>
@@ -96,8 +100,8 @@
     <section class="card" aria-labelledby="ed-main">
       <h3 id="ed-main"><span lang="he">קול סופר</span><span lang="en">KolScribe (קול סופר)</span></h3>
       <p class="who">
-        <span lang="he">לדוברי עברית, ללימוד תורה ולמשתמשי אוצריא. ממשק בעברית ובאנגלית.</span>
-        <span lang="en">For Hebrew speakers, Torah study and Otzaria users. Hebrew and English interface.</span>
+        <span lang="he">תמלול ו-OCR לעברית ולאנגלית: קריאת דפים מודפסים, קובצי PDF ותמונות (וגם כתב יד בעברית) לטקסט שאפשר לערוך, לחפש ולייצא. ממשק בעברית ובאנגלית.</span>
+        <span lang="en">Speech-to-text and OCR for Hebrew and English: read printed pages, PDFs and pictures (and Hebrew handwriting) into text you can edit, search and export. Hebrew and English interface.</span>
       </p>
       <div class="pick" data-edition="main">
         <a class="btn os-win" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribe-Setup.exe">
@@ -114,8 +118,8 @@
     <section class="card" aria-labelledby="ed-en">
       <h3 id="ed-en">KolScribe English</h3>
       <p class="who">
-        <span lang="he">לדוברי אנגלית. ממשק באנגלית בלבד. אפשר להתקין אותה לצד קול סופר.</span>
-        <span lang="en">For English speakers. English interface. Installs and runs side by side with KolScribe.</span>
+        <span lang="he">לדוברי אנגלית: תמלול, וגם OCR לקריאת דפים, קובצי PDF ותמונות באנגלית ובשפות אחרות. ממשק באנגלית בלבד. אפשר להתקין אותה לצד קול סופר.</span>
+        <span lang="en">For English speakers: speech-to-text, plus OCR that reads pages, PDFs and pictures in English and other languages. English interface. Installs and runs side by side with KolScribe.</span>
       </p>
       <div class="pick" data-edition="english">
         <a class="btn os-win" href="https://github.com/CESHLOMO/live-transcribe/releases/latest/download/KolScribeEnglish-Setup.exe">
@@ -238,19 +242,16 @@
 <script>
 (function () {
   var root = document.documentElement;
-  function setLang(l) {
+  function setLang(l, save) {
     root.lang = l; root.dir = l === "he" ? "rtl" : "ltr";
     document.title = l === "he" ? "קול סופר – הורדה" : "KolScribe – Download";
-    try { localStorage.setItem("kolscribe-dl-lang", l); } catch (e) {}
+    if (save) { try { localStorage.setItem("kolscribe-dl-lang", l); } catch (e) {} }
   }
-  var want = null;
-  var m = /[?&]lang=(he|en)\b/.exec(location.search);
-  if (m) want = m[1];
-  if (!want) { try { want = localStorage.getItem("kolscribe-dl-lang"); } catch (e) {} }
-  if (want !== "he" && want !== "en") want = "he";
-  setLang(want);
+  // The head script already chose the language (English by default); this
+  // only fixes the title and keeps the choice.
+  setLang(root.lang === "he" ? "he" : "en", false);
   document.getElementById("lang").addEventListener("click", function () {
-    setLang(root.lang === "he" ? "en" : "he");
+    setLang(root.lang === "he" ? "en" : "he", true);
   });
 
   // Put the visitor's computer first: Mac -> the Mac button is the big one.
