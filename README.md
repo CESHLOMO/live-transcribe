@@ -18,8 +18,9 @@ There are two standalone apps, built from the same code:
 | KolScribe | KolScribe English | What it is |
 |---|---|---|
 | `KolScribe-Setup.exe` | `KolScribeEnglish-Setup.exe` | **Windows installer (recommended).** Per-user, no administrator needed, updates in place. |
-| `KolScribe.exe` | `KolScribeEnglish.exe` | Portable Windows app (~65 MB). Extra models download once, the first time you use them. |
+| `KolScribe.exe` | `KolScribeEnglish.exe` | Portable Windows app (~110 MB). Extra models download once, the first time you use them. |
 | `KolScribe-Offline.exe` | `KolScribeEnglish-Offline.exe` | The same app with the models inside, for computers without internet (large). |
+| `KolScribe-Hebrew-Offline.exe` | — | A smaller offline Windows app (~600 MB) with only the Hebrew models inside. Models for other languages can be downloaded later from inside the app. |
 | `KolScribe-mac.dmg` | `KolScribeEnglish-mac.dmg` | **Mac** (macOS 12+, Apple silicon and Intel). Open it and drag the app to Applications. |
 | `KolScribe-Offline-mac.dmg` | `KolScribeEnglish-Offline-mac.dmg` | The Mac app with the models inside. |
 
@@ -80,7 +81,7 @@ If you use the [Otzaria](https://github.com/Otzaria) library app, each release a
 
 ### כתבן — תוסף לאוצריא
 
-**כתבן** (`plugins/ceshlomo.katvan-1.1.0.otzplugin`) הוא תוסף אחד לאוצריא עם לשוניות:
+**כתבן** (`ceshlomo.katvan-1.0.0.otzplugin`, ב[גרסה האחרונה](https://github.com/CESHLOMO/live-transcribe/releases/latest)) הוא תוסף אחד לאוצריא עם לשוניות:
 
 * **תמלול:** הכתבה חיה ותמלול קובץ שמע, עם האפליקציה קול סופר שבמחשב.
 * **מסמכים:** צפייה בקובצי PDF ובתמונות, חיפוש בתוך המסמך, סימניות, תוכן עניינים, ותיקיות משלכם שמופיעות גם בחיפוש הספרייה של אוצריא.
